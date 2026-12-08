@@ -6,8 +6,8 @@
 
 （已填写为「B 站私信 @Tian_XiaRi」；如需换成商用邮箱，改 `index.html` 里的联系方式即可。）
 
-- B 站私信最方便的话，可以写「B 站私信 @Tian_XiaRi」；
-- 有商用邮箱的话写邮箱，避免 QQ 被加爆。
+- 当前填写：商用邮箱 `893183357@qq.com` + B 站私信 `@Tian_XiaRi`；
+- 如需修改，直接改 `index.html` 联系方式那一行即可。
 
 ## 二、部署到 GitHub Pages（网页版，不用 Git）
 
